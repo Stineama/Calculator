@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-black min-h-screen flex items-center justify-center">
+
+  <div class="w-[350px] p-4">
+    <input type="text"id="display"class="w-full h-24 mb-4 bg-black text-white text-right text-5xl outline-none px-2">
+
+    <div class="grid grid-cols-4 gap-3">
+      <button onclick="clearDisplay()" class="bg-neutral-800 text-orange-500 rounded-3xl h-20 text-2xl">CE</button>
+      <button onclick="addInput('/')" class="bg-neutral-800 text-orange-500 rounded-3xl h-20 text-2xl">/</button>
+      <button onclick="addInput('*')" class="bg-neutral-800 text-orange-500 rounded-3xl h-20 text-2xl">*</button>
+      <button onclick="addInput('-')" class="bg-neutral-800 text-orange-500 rounded-3xl h-20 text-2xl">-</button>
+
+      <button onclick="addInput('7')" class="bg-neutral-800 text-white rounded-3xl h-20 text-2xl">7</button>
+      <button onclick="addInput('8')" class="bg-neutral-800 text-white rounded-3xl h-20 text-2xl">8</button>
+      <button onclick="addInput('9')" class="bg-neutral-800 text-white rounded-3xl h-20 text-2xl">9</button>
+      <button onclick="addInput('+')" class="bg-neutral-800 text-orange-500 rounded-3xl h-20 text-2xl">+</button>
+
+      <button onclick="addInput('4')" class="bg-neutral-800 text-white rounded-3xl h-20 text-2xl">4</button>
+      <button onclick="addInput('5')" class="bg-neutral-800 text-white rounded-3xl h-20 text-2xl">5</button>
+      <button onclick="addInput('6')" class="bg-neutral-800 text-white rounded-3xl h-20 text-2xl">6</button>
+      <button onclick="addInput('%')" class="bg-neutral-800 text-orange-500 rounded-3xl h-20 text-2xl">%</button>
+
+      <button onclick="addInput('1')" class="bg-neutral-800 text-white rounded-3xl h-20 text-2xl">1</button>
+      <button onclick="addInput('2')" class="bg-neutral-800 text-white rounded-3xl h-20 text-2xl">2</button>
+      <button onclick="addInput('3')" class="bg-neutral-800 text-white rounded-3xl h-20 text-2xl">3</button>
+      <button onclick="result()" class="bg-orange-500 text-white rounded-3xl h-20 text-3xl">=</button>
+
+      <button onclick="addInput('0')" class="bg-neutral-800 text-white rounded-3xl h-20 col-span-4 text-2xl">0</button>
+    </div>
+  </div>
+
+  <script src="calculator.js"></script>
+</body>
+</html>
